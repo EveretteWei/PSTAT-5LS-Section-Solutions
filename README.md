@@ -3,6 +3,10 @@
 Solutions for the section meetings, for review.
 
 > [!IMPORTANT]
+> ### 📢 New Zoom Link
+> Please join using this link: **https://ucsb.zoom.us/j/82337243290**
+
+> [!IMPORTANT]
 > ### 📢 Thanksgiving Week: Section is ONLINE via Zoom
 > **Zoom link:** **https://ucsb.zoom.us/j/83599287660**
 
@@ -21,3 +25,4 @@ Solutions for the section meetings, for review.
 ## Exam Review
 - [Exam 1 Review](Exam_Review/Exam_1_Review.pdf) · [Solutions](Exam_Review/Exam_1_Review_Solutions.pdf)
 - [Exam 2 Review](Exam_Review/Exam_2_Review.pdf) · [Solutions](Exam_Review/Exam_2_Review_Solutions.pdf)
+- [Final Exam Review](Exam_Review/Final_Exam_Review.pdf) · [Solutions](Exam_Review/Final_Exam_Review_Solutions.pdf) · [Formula Sheet](Exam_Review/Final_Exam_Formula_Sheet.pdf)
